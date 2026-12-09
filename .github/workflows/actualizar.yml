@@ -78,6 +78,15 @@ jobs:
       - id: pages
         uses: actions/deploy-pages@v4
 
+      # Tablero del portal de Estudios (adimra.org.ar/estudios/tableros/tcrm):
+      # manda los mismos datos como seis series para socios. Va despues de
+      # Pages para que una falla del portal no frene la publicacion de siempre.
+      # Sin el secreto ADIMRA_ESTUDIOS_KEY avisa y sigue.
+      - name: Actualizar series del portal de Estudios
+        env:
+          ADIMRA_ESTUDIOS_KEY: ${{ secrets.ADIMRA_ESTUDIOS_KEY }}
+        run: python portal_estudios.py
+
       # La bitacora se conserva aunque algo haya fallado, que es cuando mas
       # se necesita.
       - name: Guardar bitacora
