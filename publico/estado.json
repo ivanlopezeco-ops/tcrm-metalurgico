@@ -1,9 +1,10 @@
 {
-  "actualizado":"2026-12-09 15:43",
-  "ultimo_dato":"2026-12-04",
+  "actualizado":"2026-12-10 01:12",
+  "ultimo_dato":"2026-12-09",
   "series":24,
   "socios":28,
   "avisos":[
+    "cotizacion nominal atrasada (ultimo: 2026-12-04)",
     "la base de comercio de EXPO tiene 9 meses de atraso (ultimo: 2026-03); hay que reexportar desde Power BI"
   ]
 }
